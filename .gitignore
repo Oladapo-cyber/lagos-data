@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Tool caches and metadata
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project heavy/generated data (recreatable)
+raw_pdfs/
+Extracted_Images/
+linked_csvs/
+Tracking_Files/
+
+# Temporary and logs
+*.log
+*.tmp
+*:Zone.Identifier
